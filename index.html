@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEPI</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">Weather Now</div>
+            <h1 class="title">How’s the sky looking today?</h1>
+            <div class="search">
+                <input type="text" placeholder="Search city..." class="search-input">
+                <button class="search-btn">Search</button>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <div class="left-section">
+                <div class="main-weather-card">
+                    <h2 class="city">Cairo, Egypt</h2>
+                    <p class="date">February 9, 2026</p>
+                    <div class="temp-icon">
+                        <div class="temp">20°</div>
+                        <div class="weather-icon">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                                <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="info-cards">
+                    <div class="info-card">
+                        <p>Feels Like</p>
+                        <span>22°</span>
+                    </div>
+                    <div class="info-card">
+                        <p>Humidity</p>
+                        <span>65%</span>
+                    </div>
+                    <div class="info-card">
+                        <p>Wind</p>
+                        <span>10 km/h</span>
+                    </div>
+                    <div class="info-card">
+                        <p>Precipitation</p>
+                        <span>0 mm</span>
+                    </div>
+                </div>
+            </div>
+            
+            <aside class="hourly-forecast">
+                <h3>Hourly Forecast</h3>
+                <div class="hourly-item">
+                    <span>12:00</span>
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>20°</span>
+                </div>
+                <div class="hourly-item">
+                    <span>15:00</span>
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>22°</span>
+                </div>
+                <div class="hourly-item">
+                    <span>18:00</span>
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16a4.97 4.97 0 0 0 4.9-4.9A4.97 4.97 0 0 0 7 6.1a4.97 4.97 0 0 0-4.9 4.9A4.97 4.97 0 0 0 7 16z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <path d="M11 16h2a2 2 0 0 0 2-2v-1a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <line x1="13" y1="12" x2="15" y2="12" stroke="#87CEEB" stroke-width="2"/>
+                        <line x1="13" y1="14" x2="15" y2="14" stroke="#87CEEB" stroke-width="2"/>
+                    </svg>
+                    <span>18°</span>
+                </div>
+                <!-- Add more hourly items as needed -->
+            </aside>
+        </main>
+        
+        <section class="daily-forecast">
+            <h3>7-Day Forecast</h3>
+            <div class="daily-cards">
+                <div class="daily-card">
+                    <p>Mon</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>20° / 15°</span>
+                </div>
+                <div class="daily-card">
+                    <p>Tue</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>22° / 16°</span>
+                </div>
+                <!-- Add more daily cards for 7 days -->
+                <div class="daily-card">
+                    <p>Wed</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16a4.97 4.97 0 0 0 4.9-4.9A4.97 4.97 0 0 0 7 6.1a4.97 4.97 0 0 0-4.9 4.9A4.97 4.97 0 0 0 7 16z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <path d="M11 16h2a2 2 0 0 0 2-2v-1a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <line x1="13" y1="12" x2="15" y2="12" stroke="#87CEEB" stroke-width="2"/>
+                        <line x1="13" y1="14" x2="15" y2="14" stroke="#87CEEB" stroke-width="2"/>
+                    </svg>
+                    <span>18° / 12°</span>
+                </div>
+                <div class="daily-card">
+                    <p>Thu</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>24° / 17°</span>
+                </div>
+                <div class="daily-card">
+                    <p>Fri</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>26° / 18°</span>
+                </div>
+                <div class="daily-card">
+                    <p>Sat</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16a4.97 4.97 0 0
+                                        <div class="daily-card">
+                    <p>Sat</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 16a4.97 4.97 0 0 0 4.9-4.9A4.97 4.97 0 0 0 7 6.1a4.97 4.97 0 0 0-4.9 4.9A4.97 4.97 0 0 0 7 16z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <path d="M11 16h2a2 2 0 0 0 2-2v-1a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v1a2 2 0 0 0 2 2z" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+                        <line x1="13" y1="12" x2="15" y2="12" stroke="#87CEEB" stroke-width="2"/>
+                        <line x1="13" y1="14" x2="15" y2="14" stroke="#87CEEB" stroke-width="2"/>
+                    </svg>
+                    <span>19° / 13°</span>
+                </div>
+                <div class="daily-card">
+                    <p>Sun</p>
+                    <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="#FFD700" stroke-width="2"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="#FFD700" stroke-width="2"/>
+                    </svg>
+                    <span>21° / 14°</span>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js">
+        // Simple search functionality (placeholder - in a real app, integrate with a weather API)
+const searchBtn = document.querySelector('.search-btn');
+const searchInput = document.querySelector('.search-input');
+
+searchBtn.addEventListener('click', () => {
+    const city = searchInput.value.trim();
+    if (city) {
+        alert(`Searching for weather in ${city}... (This is a demo - integrate with a real API like OpenWeatherMap)`);
+        // Here you would fetch data from an API and update the UI
+    } else {
+        alert('Please enter a city name.');
+    }
+});
+
+// Add hover effects for 3D depth (already handled in CSS, but JS can enhance if needed)
+// No additional JS required for the basic interactions as they are CSS-based.
+    </script>
+
+</body>
+</html>
